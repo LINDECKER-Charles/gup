@@ -129,7 +129,7 @@
     "@vitest/coverage-v8": "^4.1.12",
     "@xterm/headless": "6.0.0",
     "audit-ci": "^7.1.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "eslint-plugin-security": "^4.2.1",
     "happy-dom": "^21.0.4",
     "tsup": "^9.0.0",
